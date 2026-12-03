@@ -56,7 +56,7 @@ State the fixed-order full-switch task and delayed-input channel learning using 
 
 ### M13 · When is one classical bit a complete channel program?
 
-Use the early probe $`|+\rangle`$ to identify the promise $`\{\operatorname{id},\operatorname{Ad}_Z\}`$. Explain how the stored result fixes a known retrieval gate in both control branches. **Dependencies** M07–M09. **Read** [qubit example](GUIDE_BRIDGE.md#work-through-a-qubit-example).
+Use the early probe $`|+\rangle`$ to identify the promise $`\{\mathrm{id},\mathrm{Ad}_Z\}`$. Explain how the stored result fixes a known retrieval gate in both control branches. **Dependencies** M07–M09. **Read** [qubit example](GUIDE_BRIDGE.md#work-through-a-qubit-example).
 
 ### M14 · How can a quantum program control the placement of a process?
 

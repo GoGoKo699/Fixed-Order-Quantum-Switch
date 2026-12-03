@@ -1,18 +1,18 @@
 # Fixed-Order Quantum Switch
 
-How well can a circuit simulate the coherent quantum switch if every query to channel $A$ must finish before the sole query to channel $B$?
+How well can a circuit simulate the coherent quantum switch if every query to channel $`A`$ must finish before the sole query to channel $`B`$?
 
-The optimal worst-case half-diamond error equals the error of **learning $A$ for later use** with the same number of calls. The result applies to any promised family of $d$-dimensional channels in the early slot and arbitrary channels in the late slot. The converse already holds for late unitaries from a finite exact unitary 2-design.
+The optimal worst-case half-diamond error equals the error of **learning $`A`$ for later use** with the same number of calls. The result applies to any promised family of $`d`$-dimensional channels in the early slot and arbitrary channels in the late slot. The converse already holds for late unitaries from a finite exact unitary 2-design.
 
 | Early-channel promise | Fixed-order result |
 | --- | --- |
-| Arbitrary unknown unitary on $d$ levels, one early call | Optimal half-diamond error $1-2/d^2$. |
-| Arbitrary $d$-symbol stochastic channel, $k$ early calls | Optimal half-diamond error $\bigl(1-\min\{k,d\}/d\bigr)(1-1/d)$. |
-| Distinct qubit amplitude-damping channels with rates in $(0,1)$ | Exact simulation is impossible for every finite early query budget. |
+| Arbitrary unknown unitary on $`d`$ levels, one early call | Optimal half-diamond error $`1-2/d^2`$. |
+| Arbitrary $`d`$-symbol stochastic channel, $`k`$ early calls | Optimal half-diamond error $`\bigl(1-\min(k,d)/d\bigr)(1-1/d)`$. |
+| Distinct qubit amplitude-damping channels with rates in $`(0,1)`$ | Exact simulation is impossible for every finite early query budget. |
 
-The simulator stores a program for $A$, then uses the **same known decoder dilation** coherently on either side of the physical call to $B$. It retains one program and environment across the two control branches. For the converse, a unitary average converts the simulator's early stage into a program that can accept data arriving later. The conversion preserves the worst-case error on inputs that are entangled with a reference.
+The simulator stores a program for $`A`$, then uses the **same known decoder dilation** coherently on either side of the physical call to $`B`$. It retains one program and environment across the two control branches. For the converse, a unitary average converts the simulator's early stage into a program that can accept data arriving later. The conversion preserves the worst-case error on inputs that are entangled with a reference.
 
-The counted resources are the early calls to $A$ and one ordinary forward call to $B$. The circuit uses known controls, internal memory and a decoder. The query result assumes these internal operations are available. The analysis concerns a fixed early/late schedule.
+The counted resources are the early calls to $`A`$ and one ordinary forward call to $`B`$. The circuit uses known controls, internal memory and a decoder. The query result assumes these internal operations are available. The analysis concerns a fixed early/late schedule.
 
 ## Read and reproduce
 

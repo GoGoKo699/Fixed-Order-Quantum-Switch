@@ -17,9 +17,9 @@ The guide calls the switch's external target input and output $`P`$ and $`F`$, a
 
 ## Work through a qubit example
 
-Take the promise $`A\in\{\operatorname{id},\operatorname{Ad}_Z\}`$, where $`\operatorname{Ad}_Z(\rho)=Z\rho Z^\dagger`$. Use the early call on $`|+\rangle`$. The outputs are $`|+\rangle`$ and $`|-\rangle`$, respectively. An $`X`$-basis measurement identifies the channel exactly, and one stored classical bit tells the later circuit whether its known retrieval gate is the identity or $`Z`$.
+Take the promise $`A\in\{\mathrm{id},\mathrm{Ad}_Z\}`$, where $`\mathrm{Ad}_Z(\rho)=Z\rho Z^\dagger`$. Use the early call on $`|+\rangle`$. The outputs are $`|+\rangle`$ and $`|-\rangle`$, respectively. An $`X`$-basis measurement identifies the channel exactly, and one stored classical bit tells the later circuit whether its known retrieval gate is the identity or $`Z`$.
 
-The circuit applies that known gate before the sole physical $`B`$ query in control branch 0 and after it in branch 1. The gate choice is fixed by the stored bit in both branches. For the test filling $`B=\operatorname{Ad}_X`$ and $`A=\operatorname{Ad}_Z`$, the branch products are $`XZ`$ and $`ZX=-XZ`$. Starting from $`|+\rangle|\psi\rangle`$, the output is $`|-\rangle XZ|\psi\rangle`$. For $`A=\operatorname{id}`$ the control stays $`|+\rangle`$. A control measurement in the $`X`$ basis reads this phase directly. The construction uses an ordinary $`B`$ call and works for every filling of that slot. Choosing $`X`$ here makes the interference visible.
+The circuit applies that known gate before the sole physical $`B`$ query in control branch 0 and after it in branch 1. The gate choice is fixed by the stored bit in both branches. For the test filling $`B=\mathrm{Ad}_X`$ and $`A=\mathrm{Ad}_Z`$, the branch products are $`XZ`$ and $`ZX=-XZ`$. Starting from $`|+\rangle|\psi\rangle`$, the output is $`|-\rangle XZ|\psi\rangle`$. For $`A=\mathrm{id}`$ the control stays $`|+\rangle`$. A control measurement in the $`X`$ basis reads this phase directly. The construction uses an ordinary $`B`$ call and works for every filling of that slot. Choosing $`X`$ here makes the interference visible.
 
 ## Follow both directions of the theorem
 
