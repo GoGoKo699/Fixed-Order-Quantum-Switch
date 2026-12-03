@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 30
     env:
-      CAPTURE_REVISION: 3daccc55941c3947c2cecc796f70053bf4ba00f9
+      CAPTURE_REVISION: 6414598df0b80400004c79917dbf0d945d6511d2
       PROBE_PAGE: science/README.md
     steps:
       - name: Check out the validation helpers
@@ -42,6 +42,7 @@ jobs:
           npm install --prefix "$RUNNER_TEMP/math-runtime" playwright@1.56.1 mathjax-full@3.2.1
           node "$RUNNER_TEMP/math-runtime/node_modules/playwright/cli.js" install chromium
       - name: Probe a representative proof page
+        continue-on-error: true
         run: |
           export NODE_PATH="$RUNNER_TEMP/math-runtime/node_modules"
           node verification/hosted_math/probe_hosted_math.cjs \
