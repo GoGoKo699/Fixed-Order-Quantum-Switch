@@ -1,0 +1,14 @@
+# Fixed-Order Quantum Switch
+
+> How accurately can the full coherent switch be simulated when every A call precedes the single B call? The minimax half-diamond error equals the delayed-input programming error of A with the same budget.
+
+- [Overview](README.md) explains the resource model and applications.
+- [Proof](science/README.md) defines the switch, the query promise, coherent decoder synthesis and the unitary-twirl converse.
+- [Benchmarks](science/benchmarks.md) covers the unitary one-query optimum, classical query budget and finite-prefix damping obstruction.
+- [Learning map](learning/MILESTONES.md) lists 30 milestones in prerequisite order.
+- [Tutorial bridge](learning/GUIDE_BRIDGE.md) maps Taranto et al. to this project's notation and proof.
+- [Reproduction](verification/README.md) documents the checks and their scope.
+- [Related work](references/RELATED_WORK.md) records inherited results and the precise distinction in access.
+- [Bibliography](references/BIBLIOGRAPHY.md) gives source locators.
+
+The result concerns deterministic circuits, ordinary forward slots, one B use, full control-target output, and reference-extended channel error. The converse applies when B includes the adjoints of an exact unitary 2-design. Timing and query budget are part of the claim.
